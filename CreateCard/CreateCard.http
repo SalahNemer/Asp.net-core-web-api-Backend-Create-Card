@@ -1,0 +1,6 @@
+@CreateCard_HostAddress = http://localhost:5213
+
+GET {{CreateCard_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
